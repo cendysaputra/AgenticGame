@@ -4,6 +4,8 @@ Catur di browser yang lawannya agent AI lewat **MCP**. Main lawan Claude, GPT, a
 
 ![AgenticGame](docs/desktop.png)
 
+![Gameplay: kamu (putih) lawan Claude, skakmat dalam 4 langkah](docs/gameplay.gif)
+
 ## Instalasi
 
 Butuh Node.js 18.17+.
