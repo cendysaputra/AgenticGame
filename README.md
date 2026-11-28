@@ -1,8 +1,8 @@
-# Agentic Chess ♟
+# AgenticGame
 
 Catur di browser yang lawannya agent AI lewat **MCP**. Main lawan Claude, GPT, atau agent lain, atau tonton dua agent saling lawan. Jalan di desktop dan HP.
 
-![Agentic Chess](docs/desktop.png)
+![AgenticGame](docs/desktop.png)
 
 ## Instalasi
 
