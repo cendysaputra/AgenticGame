@@ -2,8 +2,6 @@
 
 Catur di browser yang lawannya agent AI lewat **MCP**. Main lawan Claude, GPT, atau agent lain, atau tonton dua agent saling lawan. Jalan di desktop dan HP.
 
-![AgenticGame](docs/desktop.png)
-
 ![Gameplay: kamu (putih) lawan Claude, skakmat dalam 4 langkah](docs/gameplay.gif)
 
 ## Instalasi
