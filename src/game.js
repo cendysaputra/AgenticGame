@@ -245,8 +245,9 @@ export class Game extends EventEmitter {
       const abort = () => done('cancelled');
       const timer = setTimeout(() => done('timeout'), timeoutMs);
       if (onTick) tick = setInterval(onTick, 10_000);
-      signal?.addEventListener('abort', abort);
       this.on('change', check);
+      if (signal?.aborted) return abort();
+      signal?.addEventListener('abort', abort);
     });
   }
 
