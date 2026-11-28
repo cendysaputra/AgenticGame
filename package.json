@@ -1,0 +1,32 @@
+{
+  "name": "agentic-chess",
+  "version": "1.0.0",
+  "description": "Chess on a web board where AI agents play over MCP: agent vs you, or agent vs agent (e.g. Claude vs GPT).",
+  "type": "module",
+  "bin": {
+    "agentic-chess": "bin/agentic-chess.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "public"
+  ],
+  "scripts": {
+    "start": "node bin/agentic-chess.js --http --open",
+    "test": "node test/play.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": ["mcp", "model-context-protocol", "chess", "catur", "ai-agent", "claude", "llm"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cendysaputra/AgenticGame.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "chess.js": "1.4.0",
+    "zod": "4.6.7"
+  }
+}
