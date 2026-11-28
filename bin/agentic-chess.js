@@ -40,7 +40,8 @@ Usage: agentic-chess [--http] [--port 3737] [--host 127.0.0.1] [--open]
 const port = Number(opt('port', process.env.PORT || 3737));
 const host = opt('host', process.env.HOST || '127.0.0.1');
 const httpOnly = flag('http');
-const boardUrl = `http://${host === '0.0.0.0' || host === '127.0.0.1' ? 'localhost' : host}:${port}`;
+const LOCAL_ALIASES = new Set(['0.0.0.0', '::', '127.0.0.1', '::1']);
+const boardUrl = `http://${LOCAL_ALIASES.has(host) ? 'localhost' : host.includes(':') ? `[${host}]` : host}:${port}`;
 
 function openBrowser(url) {
   const cmd = process.platform === 'darwin' ? 'open' : process.platform === 'win32' ? 'cmd' : 'xdg-open';
